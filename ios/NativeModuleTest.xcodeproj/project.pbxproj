@@ -15,6 +15,9 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		0CEA54492F3628A5005BECFD /* Metrica.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = Metrica.mm; sourceTree = "<group>"; };
+		0CEA544A2F3628A5005BECFD /* Metrica.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Metrica.swift; sourceTree = "<group>"; };
+		0CEA544B2F3628A5005BECFD /* Metrica-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Metrica-Bridging-Header.h"; sourceTree = "<group>"; };
 		13B07F961A680F5B00A75B9A /* NativeModuleTest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NativeModuleTest.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = NativeModuleTest/Images.xcassets; sourceTree = "<group>"; };
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = NativeModuleTest/Info.plist; sourceTree = "<group>"; };
@@ -39,6 +42,25 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		0CEA54482F36288F005BECFD /* modules */ = {
+			isa = PBXGroup;
+			children = (
+				0CEA544C2F3628A5005BECFD /* ios */,
+			);
+			path = modules;
+			sourceTree = "<group>";
+		};
+		0CEA544C2F3628A5005BECFD /* ios */ = {
+			isa = PBXGroup;
+			children = (
+				0CEA54492F3628A5005BECFD /* Metrica.mm */,
+				0CEA544A2F3628A5005BECFD /* Metrica.swift */,
+				0CEA544B2F3628A5005BECFD /* Metrica-Bridging-Header.h */,
+			);
+			name = ios;
+			path = ../modules/metrica/ios;
+			sourceTree = SOURCE_ROOT;
+		};
 		13B07FAE1A68108700A75B9A /* NativeModuleTest */ = {
 			isa = PBXGroup;
 			children = (
@@ -70,6 +92,7 @@
 		83CBB9F61A601CBA00E9B192 = {
 			isa = PBXGroup;
 			children = (
+				0CEA54482F36288F005BECFD /* modules */,
 				13B07FAE1A68108700A75B9A /* NativeModuleTest */,
 				832341AE1AAA6A7D00B99B32 /* Libraries */,
 				83CBBA001A601CBA00E9B192 /* Products */,

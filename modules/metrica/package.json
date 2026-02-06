@@ -1,0 +1,14 @@
+{
+  "name": "react-native-metrica",
+  "version": "0.0.0",
+  "description": "appmetrica for RN",
+  "main": "src/index",
+  "author": " <> ()",
+  "license": "UNLICENSED",
+  "homepage": "#readme",
+  "create-react-native-library": {
+    "type": "module-legacy",
+    "languages": "kotlin-swift",
+    "version": "0.42.1"
+  }
+}
